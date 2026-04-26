@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8"><title>Our Services | HealthSync</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <meta name="description" content="HealthSync Medical Center - Where Health and Technology Work in Sync.">
+<meta property="og:image" content="assets/hero-preview.jpg">
+<link rel="icon" href="assets/favicon.ico">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        brandGreen: '#A7D7C5',
+                        brandTeal: '#5FB494',
+                        brandDark: '#111827',
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        body { font-family: 'Inter', sans-serif; }
+        .glass-card { background: rgba(255, 255, 255, 0.8); backdrop-filter: blur(10px); }
+    </style>
+</head>
+<body class="bg-gray-50">
+
+    <nav class="flex items-center justify-between px-10 py-6 max-w-7xl mx-auto">
+        <div class="flex items-center gap-2">
+            <div class="w-8 h-8 bg-brandDark rounded-full flex items-center justify-center">
+                <span class="text-white font-bold">X</span>
+            </div>
+            <span class="text-xl font-bold tracking-tight">HealthSync</span>
+        </div>
+        
+        <div class="hidden md:flex gap-8 items-center">
+      <a href="../index.html" class="text-sm font-medium hover:text-brandTeal transition">home</a>          
+    <a href="/pages/services.html" class="text-sm font-medium hover:text-brandTeal transition">Our Service</a>
+    <a href="/pages/technology.html" class="text-sm font-medium hover:text-brandTeal transition">Medicine Technology</a>
+    <a href="/pages/president.html  " class="text-sm font-medium hover:text-brandTeal transition">About President</a>
+</div>
+
+        <div class="flex items-center gap-6">
+            <p class="text-xs font-semibold">Emergency: <span class="text-brandTeal">(123) 911-0000</span></p>
+            <button class="bg-brandGreen p-2 rounded-full">
+                <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16m-7 6h7" />
+                </svg>
+            </button>
+        </div>
+    </nav>
+    <section class="max-w-7xl mx-auto px-10 py-20">
+        <h1 class="text-4xl font-bold mb-10">Our Medical Services</h1>
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+            <div class="bg-white p-8 rounded-3xl shadow-sm">
+                <h3 class="text-xl font-bold text-teal-600">Cardiology</h3>
+                <p class="text-gray-500 mt-2">Advanced heart care and diagnostic imaging.</p>
+            </div>
+            <div class="bg-white p-8 rounded-3xl shadow-sm">
+                <h3 class="text-xl font-bold text-teal-600">Neurology</h3>
+                <p class="text-gray-500 mt-2">Specialized treatment for brain and nervous system disorders.</p>
+            </div>
+        </div>
+        <a href="index.html" class="inline-block mt-10 text-sm font-bold">← Back to Home</a>
+    </section>
+</body>
+</html>

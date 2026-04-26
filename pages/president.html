@@ -1,0 +1,64 @@
+    <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8"><title>About President | HealthSync</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <meta name="description" content="HealthSync Medical Center - Where Health and Technology Work in Sync.">
+<meta property="og:image" content="assets/hero-preview.jpg">
+<link rel="icon" href="assets/favicon.ico">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        brandGreen: '#A7D7C5',
+                        brandTeal: '#5FB494',
+                        brandDark: '#111827',
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        body { font-family: 'Inter', sans-serif; }
+        .glass-card { background: rgba(255, 255, 255, 0.8); backdrop-filter: blur(10px); }
+    </style>
+</head>
+<body class="bg-[#A7D7C5]/10">
+
+      <nav class="flex items-center justify-between px-10 py-6 max-w-7xl mx-auto">
+        <div class="flex items-center gap-2">
+            <div class="w-8 h-8 bg-brandDark rounded-full flex items-center justify-center">
+                <span class="text-white font-bold">X</span>
+            </div>
+            <span class="text-xl font-bold tracking-tight">HealthSync</span>
+        </div>
+        
+        <div class="hidden md:flex gap-8 items-center">
+      <a href="../index.html" class="text-sm font-medium hover:text-brandTeal transition">home</a>          
+    <a href="/pages/services.html" class="text-sm font-medium hover:text-brandTeal transition">Our Service</a>
+    <a href="/pages/technology.html" class="text-sm font-medium hover:text-brandTeal transition">Medicine Technology</a>
+    <a href="/pages/president.html  " class="text-sm font-medium hover:text-brandTeal transition">About President</a>
+</div>
+
+        <div class="flex items-center gap-6">
+            <p class="text-xs font-semibold">Emergency: <span class="text-brandTeal">(123) 911-0000</span></p>
+            <button class="bg-brandGreen p-2 rounded-full">
+                <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16m-7 6h7" />
+                </svg>
+            </button>
+        </div>
+    </nav>
+    <section class="max-w-4xl mx-auto px-10 py-20 text-center">
+        <img src="https://images.unsplash.com/photo-1612349317150-e413f6a5b16d?auto=format&fit=crop&q=80&w=400" class="w-48 h-48 rounded-full mx-auto border-8 border-white shadow-lg mb-8">
+        <h1 class="text-3xl font-bold italic">A Message from our President</h1>
+        <p class="text-xl text-teal-800 mt-2 font-semibold">Dr. Jonathan Reyes, MD</p>
+        <div class="mt-8 text-gray-700 leading-relaxed text-lg">
+            "Our mission is to bridge the gap between human empathy and technological precision. At HealthSync, we don't just treat symptoms; we care for people."
+        </div>
+        <a href="index.html" class="inline-block mt-10 px-6 py-2 bg-slate-900 text-white rounded-full">Back to Home</a>
+    </section>
+</body>
+</html>
